@@ -4,10 +4,10 @@ header("Access-Control-Allow-Methods: GET, POST, OPTIONS");
 header("Access-Control-Allow-Headers: Content-Type");
 
 // Database connection
-$host = getenv('bp2vb6mel38xzxwuxz62-mysql.services.clever-cloud.com');
-$user = getenv('uw3cqzkcnfha7wcn');
-$password = getenv('OjdKHHhJVSh20d601aYF');
-$database = getenv('bp2vb6mel38xzxwuxz62');
+$host = getenv('DB_HOST');          // Use the environment variable name
+$user = getenv('DB_USER');          // Use the environment variable name
+$password = getenv('DB_PASSWORD');   // Use the environment variable name
+$database = getenv('DB_NAME');      // Use the environment variable name
 
 $conn = new mysqli($host, $user, $password, $database);
 
