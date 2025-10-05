@@ -1,0 +1,14 @@
+{
+  "name": "wwaa-php-backend",
+  "type": "php",
+  "build": {
+    "flavor": "composer"
+  },
+  "deploy": {
+    "webroot": "/"
+  },
+  "addons": [],
+  "env": {
+    "CC_PRE_BUILD_HOOK": "composer install"
+  }
+}
